@@ -2,9 +2,9 @@
 
 # Olá, eu sou Bruno Marafiga 👋
 
-### 📊 Dados, BI & Automação | Governança de Dados (LGPD/DMBOK) & IA
+### 📊 Dados, Business Intelligence & IA Aplicada | SQL, Python, Power BI (DAX) & Governança (LGPD)
 **Graduando em Gestão da Informação — Universidade Federal do Paraná (UFPR)**  
-*Formação complementar em disciplinas de Mestrado do Programa de Pós-Graduação em Ciência de Dados (PPGCD/UFPR)*
+*5 disciplinas cursadas no Mestrado em Ciência de Dados (PPGCD/UFPR) • Pesquisador no Projeto HarmonIA (UFPR + Banco Itaú)*
 
 <p align="center">
   <a href="https://linkedin.com/in/bruno-marafiga" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -15,7 +15,7 @@
 
 ---
 
-> *"Transformo processos manuais, dados fragmentados e exigências regulatórias em pipelines automatizados, bases governadas e dashboards estratégicos para tomada de decisão."*
+> *"Transformo bases fragmentadas e processos manuais em painéis executivos no Power BI, consultas SQL e automações auditáveis em Python — conectando rigor estatístico e governança de dados (LGPD)."*
 
 </div>
 
@@ -23,67 +23,72 @@
 
 ## 👨‍💻 Sobre Mim
 
-Sou graduando em **Gestão da Informação** na **Universidade Federal do Paraná (UFPR)** (conclusão prevista: Dez/2027) com sólida base interdisciplinar em métodos de pesquisa quantitativa/qualitativa e formação complementar em nível de pós-graduação no **PPGCD/UFPR**.
+Sou graduando em **Gestão da Informação** na **Universidade Federal do Paraná (UFPR)** (conclusão prevista: Dez/2027), com 5 disciplinas cursadas no Mestrado em Ciência de Dados (**PPGCD/UFPR**) e artigo científico publicado em bancos vetoriais e embeddings (2025).
 
 Minha atuação conecta as duas pontas da operação de dados:
-1. **Profundidade Técnica:** Extração, limpeza, modelagem e automação de fluxos via código (`Python`, `R`, `SQL`).
-2. **Visão Institucional & Governança:** Organização informacional, conformidade regulatória (`LGPD`/`DMBOK`) e comunicação executiva via `Power BI`.
-
-Ao longo da minha trajetória na UFPR — organização com **mais de 40 mil usuários ativos** —, atuo diretamente na resolução de gargalos operacionais em dados, automação algorítmica e pesquisa em inteligência artificial.
+1. **Análise, BI & Código:** Construção de painéis executivos (`Power BI` com `DAX` e `Power Query M`), consultas (`SQL` — MySQL, PostgreSQL, SQLite) e automações/pipelines em `Python` e `R`.
+2. **Governança & IA Aplicada:** Conformidade regulatória (`LGPD`/`DAMA-DMBOK`), auditoria transacional e pipelines híbridos com LLMs locais e em nuvem.
 
 ---
 
 ## 🏛️ Experiência Institucional & Pesquisa
 
-* **Estágio em Dados & Gestão Operacional — PROGRAD / COAPPE (UFPR):**
-  * Concepção e execução de algoritmo em Python (`pandas`, `random`, `openpyxl`) para atribuição automatizada de avaliadores e ensalamento do **SIEPE 2026** sobre base de **mais de 1.700 resumos** (EAF, ENEC e Edisp).
-  * Redução do tempo de alocação de **semanas de trabalho manual em planilhas para menos de 10 minutos**, com 0% de autoavaliação (zero conflito de interesse).
-  * Criação de pipeline em Python para geração em lote de milhares de certificados oficiais em `.docx` do Programa de Voluntariado Acadêmico (PVA).
-  * Elaboração de relatório técnico de encerramento em padrão **PMI / PMBOK** e proposta de software submetida à **AGTIC** (Superintendência de TIC da UFPR).
+* **Estagiário em Dados e Gestão Operacional — PROGRAD / COAPPE (UFPR)** *(Abr/2026 – Presente)*
+  * Desenvolvi algoritmo auditável em Python (`pandas`, `openpyxl`, `csv`) para alocação de avaliadores e ensalamento da **17ª SIEPE** sobre **mais de 1.700 resumos** (ambiente com +40 mil usuários ativos), reduzindo semanas de trabalho manual para **menos de 10 minutos** com **0% de autoavaliação**.
+  * Criei pipeline em Python (`python-docx`) para emissão em lote de certificados do PVA, conduzi validações funcionais (UAT), redigi relatório em padrão **PMI/PMBOK** e submeti proposta formal de requisitos de software à **AGTIC/UFPR**.
 
-* **Pesquisador em Dados para IA — Observatório Brasileiro de Inteligência Artificial (OBIA / UFPR):**
-  * Desenvolvimento de pipelines de Web Scraping em larga escala e Processamento de Linguagem Natural (NLP) em Python.
-  * Higienização, tratamento, normalização e *feature engineering* de dados textuais não estruturados para corpora de treinamento em Machine Learning.
+* **Pesquisador em IA e Engenharia de Dados — Projeto HarmonIA / LumIA (UFPR + Banco Itaú)** *(Set/2026 – Presente)*
+  * Construí o pipeline incremental [`webcrawler-tool-context`](https://github.com/brunomarafiga/webcrawler-tool-context) (Python 3.12, `uv`/Poetry, CLI) com crawling em conformidade com `robots.txt` e hash SHA-256 para catalogação de **226 ferramentas de IA e Dados**.
+  * Modelei banco relacional de auditoria em **SQLite** (3 tabelas: `crawl_log`, `scrape_evidence`, `generation_log`) e integrei inferência híbrida (**Ollama/Qwen 2.5 7B local** + **Google Gemini API**) com validação determinística (600–900 caracteres, 5 elementos obrigatórios) e taxonomia de 18 campos.
 
-* **Extensão Universitária & Arquitetura da Informação — PEGI / PROGRAD (UFPR):**
-  * Mais de **420 horas dedicadas** à padronização documental, elaboração de manuais técnicos e estruturação de processos para a curricularização da extensão universitária.
+* **Estagiário em Análise de Dados e BI — Coordenadoria de Indicadores e Avaliação Institucional (CIAI / UFPR)** *(Out/2025 – Mar/2026)*
+  * Consolidei **4 anos de avaliações oficiais do MEC/SINAES (2022–2025)** em um painel executivo no **Power BI com 8 páginas e 61 visuais** (*Resumo*, *Panorama Geral*, *Série Histórica*, **ODP**, **CDT**, **INFR**, *Nuvem de Palavras* e *Matriz*) para a Reitoria, pró-reitores e coordenadores de curso.
+  * Realizei extração, limpeza, anonimização (LGPD) e estruturação de microdados sensíveis em **Python, R, SQL e Power Query (M)**, além de Análise de Conteúdo (Bardin).
+
+* **Pesquisador PIBIC em Dados para IA — Observatório Brasileiro de Inteligência Artificial (OBIA / UFPR)** *(Ago/2025 – Ago/2026)*
+  * Desenvolvi scripts de web scraping em Python (`corpus-literario-ia`) para coleta, limpeza, normalização e curadoria de corpora literários e textuais em Língua Portuguesa para pesquisa em PLN, com documentação versionada no GitHub.
+
+* **Extensionista Voluntário — PEGI / PROGRAD (UFPR)** *(Mai/2024 – Dez/2024 · 420h)*
+  * Padronização documental, manuais técnicos e fluxos informacionais para a curricularização da extensão universitária.
 
 ---
 
 ## 🚀 Projetos Técnicos em Destaque
 
-### 🛠️ Automação, Algoritmos & Inteligência Artificial
+### 🛠️ Dados, BI, Automação & Inteligência Artificial
 | Projeto | Descrição | Stack | Acesso |
-|---|---|---|:---:|
-| **[webcrawler-tool-context](https://github.com/brunomarafiga/webcrawler-tool-context)** | Pipeline automatizado de web crawling, extração de evidências e geração assistida por IA (Gemini API) para catalogação na base HarmonIA/LumIA. | `Python 3.12`, `Poetry`, `Gemini API`, `Web Scraping`, `SQLite` | [🔗 Repositório](https://github.com/brunomarafiga/webcrawler-tool-context) |
+|---|---|---|---|
+| **[webcrawler-tool-context](https://github.com/brunomarafiga/webcrawler-tool-context)** | Pipeline incremental de crawling, auditoria em SQLite e validação determinística com LLMs (Ollama/Qwen 2.5 + Gemini API) para **226 ferramentas** da base HarmonIA/LumIA (UFPR + Itaú). | `Python 3.12`, `SQLite`, `Ollama`, `Gemini API`, `uv`/`Poetry` | [🔗 Repositório](https://github.com/brunomarafiga/webcrawler-tool-context) |
+| **[extracao-relatorios-emec](https://github.com/brunomarafiga/extracao-relatorios-emec)** | Pipeline de extração e Análise de Conteúdo (Bardin) de relatórios do MEC/SINAES que alimentou o painel Power BI de **8 páginas e 61 visuais (2022–2025)** do CIAI/UFPR. | `Python`, `Pandas`, `Regex`, `PDFPlumber`, `Power BI` | [🔗 Repositório](https://github.com/brunomarafiga/extracao-relatorios-emec) |
+| **[ensalamento-siepe](https://github.com/brunomarafiga/ensalamento-siepe)** | Algoritmo heurístico em Python para alocação automatizada de avaliadores e distribuição de apresentações do SIEPE (+1.700 resumos) sem choques de horário. | `Python`, `Pandas`, `Otimização`, `Logística` | [🔗 Repositório](https://github.com/brunomarafiga/ensalamento-siepe) |
 | **[gestor-horas-formativas-ufpr](https://github.com/brunomarafiga/gestor-horas-formativas-ufpr)** | Aplicação serverless que utiliza IA generativa (Google Gemini API) para leitura, classificação e validação em lote de certificados universitários. | `Python`, `Google Gemini API`, `PyScript`, `HTML5` | [🌐 Live Demo](https://brunomarafiga.github.io/gestor-horas-formativas-ufpr/) • [Código](https://github.com/brunomarafiga/gestor-horas-formativas-ufpr) |
-| **[ensalamento-siepe](https://github.com/brunomarafiga/ensalamento-siepe)** | Algoritmo em Python para alocação automatizada de avaliadores e distribuição de apresentações do SIEPE em salas e sessões sem choques de horário. | `Python`, `Pandas`, `Otimização Combinatória`, `Logística` | [🔗 Repositório](https://github.com/brunomarafiga/ensalamento-siepe) |
 | **[gerador-certificados-ufpr](https://github.com/brunomarafiga/gerador-certificados-ufpr)** | Aplicação client-side para geração em lote de certificados personalizados diretamente no navegador a partir de planilhas Excel. | `JavaScript`, `HTML5 Canvas`, `SheetJS` | [🌐 Live Demo](https://brunomarafiga.github.io/gerador-certificados-ufpr/) • [Código](https://github.com/brunomarafiga/gerador-certificados-ufpr) |
-| **[corpus-literario-ia](https://github.com/brunomarafiga/corpus-literario-ia)** | Pipeline de extração web e pré-processamento de linguagem natural (NLP) para construção de corpora no OBIA/UFPR. | `Python`, `BeautifulSoup`, `NLP`, `Pandas` | [🔗 Repositório](https://github.com/brunomarafiga/corpus-literario-ia) |
-| **[extracao-relatorios-emec](https://github.com/brunomarafiga/extracao-relatorios-emec)** | Pipeline para extração e mineração de microdados e relatórios regulatórios do MEC/SINAES com Análise de Conteúdo (Bardin). | `Python`, `Regex`, `PDFPlumber`, `Bardin NLP` | [🔗 Repositório](https://github.com/brunomarafiga/extracao-relatorios-emec) |
+| **[corpus-literario-ia](https://github.com/brunomarafiga/corpus-literario-ia)** | Scripts de coleta web e pré-processamento textual para construção de corpus em Português durante o PIBIC no OBIA/UFPR (`2025–2026`). | `Python`, `BeautifulSoup`, `NLP`, `Pandas` | [🔗 Repositório](https://github.com/brunomarafiga/corpus-literario-ia) |
 
 ### 🔬 Pesquisa Acadêmica & Produção Científica
-| Pesquisa | Foco & Metodologia | Status & Tecnologias | Repositório |
-|---|---|---|:---:|
-| **Arquitetura da Informação & Moodle UFPR** | Investigação sobre arquitetura da informação, usabilidade e organização de conteúdos no Moodle com grupos focais e Análise Temática Reflexiva. | `TCC em Andamento`, `LaTeX`, `abntex2` | [🔗 Ver Projeto](https://github.com/brunomarafiga/pesquisa-moodle-arquitetura-informacao) |
-| **Carga Cognitiva em AVAs** | Revisão sistemática de literatura (Scopus, ERIC, Rayyan) sobre carga cognitiva e métricas biométricas (eye-tracking e GSR) em ambientes virtuais de aprendizagem. | `Artigo para PPGCD/UFPR`, `LaTeX`, `abntex2` | [🔗 Ver Projeto](https://github.com/brunomarafiga/carga-cognitiva-ambientes-virtuais) |
+| Produção / Pesquisa | Foco & Metodologia | Status / Referência | Acesso |
+|---|---|---|---|
+| **Bancos Vetoriais e Modelos de Embedding** | Avaliação comparativa de desempenho na recuperação semântica em Língua Portuguesa (*Research, Society and Development*, 2025). | `Artigo Publicado (2025)` | [🔗 DOI 10.33448/rsd-v14i10.49768](https://doi.org/10.33448/rsd-v14i10.49768) |
+| **Arquitetura da Informação & Moodle UFPR** | Investigação sobre arquitetura da informação, usabilidade (UX) e organização de conteúdos com grupos focais e Análise Temática Reflexiva. | `TCC em Andamento`, `LaTeX`, `abntex2` | [🔗 Ver Projeto](https://github.com/brunomarafiga/pesquisa-moodle-arquitetura-informacao) |
+| **Carga Cognitiva em AVAs** | Revisão sistemática de literatura (Scopus, ERIC, Rayyan) sobre carga cognitiva e métricas biométricas (eye-tracking e GSR). | `Artigo em Preparação`, `LaTeX`, `abntex2` | [🔗 Ver Projeto](https://github.com/brunomarafiga/carga-cognitiva-ambientes-virtuais) |
 
 ---
 
-## 🎓 Formação Acadêmica & Certificações de Destaque
+## 🎓 Formação Acadêmica & Formação Complementar
 
-* **Bacharelado em Gestão da Informação — UFPR** *(2023 – 2027)*
+* **Bacharelado em Gestão da Informação — UFPR** *(Ago/2023 – Dez/2027, Previsão)*
   * *Disciplinas cursadas no Programa de Pós-Graduação em Ciência de Dados (PPGCD/UFPR):*
     * Análise de Dados A (60h)
     * Estatística para Ciência de Dados (30h)
     * Métodos Quantitativos para Ciência de Dados (30h)
     * Fundamentos e Ferramentas de Ciência de Dados (30h)
-* **Certificações Técnicas com Desempenho:**
-  * **Microsoft Power BI para BI e Data Science** *(Data Science Academy — 72h / 97% de aproveitamento)*
-  * **Fundamentos de Engenharia de Dados** *(Data Science Academy — 24h / 100% de aproveitamento)*
-  * **Foundations of Project Management** *(Google / Coursera)*
-  * **Project Initiation & Project Planning** *(Google / Coursera)*
-  * **Capacitação em Vue.js e Nuxt: Nível Básico** *(UFPR — 12h / 100% de aproveitamento)*
+    * Tópicos em Ciência de Dados (30h)
+* **Graduação em Ciências Sociais — UFMT** *(Mar/2017 – Mai/2020 · Interrompida)*
+* **Formação Complementar Relevante:**
+  * **Microsoft Power BI para BI e Data Science** *(Data Science Academy — 72h)*
+  * **Fundamentos de Engenharia de Dados** *(Data Science Academy — 24h)*
+  * **Google Project Management (Foundations, Initiation & Planning)** *(Coursera)*
+  * **Capacitação em Vue.js e Nuxt: Nível Básico** *(UFPR — 12h)*
   * **R Programming** *(Johns Hopkins University / Coursera)*
 
 ---
@@ -94,11 +99,11 @@ Ao longo da minha trajetória na UFPR — organização com **mais de 40 mil usu
 
 | Domínio | Tecnologias & Frameworks |
 |---|---|
-| **Engenharia & Análise de Dados** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-CC292B?style=flat-square&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/-Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) |
-| **Business Intelligence & Visualização** | ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/-Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) `DAX` `Modelagem Dimensional` `Storytelling de Dados` |
-| **IA & Engenharia de Prompts** | ![Google Gemini](https://img.shields.io/badge/-Google%20Gemini%20API-4285F4?style=flat-square&logo=google&logoColor=white) `NLP` `Web Scraping` `Curadoria de Corpora` `PyScript` |
-| **Governança & Processos** | `LGPD (Lei 13.709/2018)` • `DMBOK / Data Quality` • `Análise de Conteúdo (Bardin)` • `PMBOK (PMI)` • `Scrum & Kanban` |
-| **Desenvolvimento & Ferramental** | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Poetry](https://img.shields.io/badge/-Poetry-60A5FA?style=flat-square&logo=poetry&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![LaTeX](https://img.shields.io/badge/-LaTeX-008080?style=flat-square&logo=latex&logoColor=white) |
+| **Análise de Dados & SQL** | ![SQL](https://img.shields.io/badge/-SQL-CC292B?style=flat-square&logo=mysql&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/-Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) `SQLite` `PostgreSQL` |
+| **Business Intelligence & Visualização** | ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/-Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) `DAX` `Power Query (M)` `Star Schema` `Storytelling de Dados` |
+| **IA & Automação** | ![Google Gemini](https://img.shields.io/badge/-Google%20Gemini%20API-4285F4?style=flat-square&logo=google&logoColor=white) `Ollama (Qwen 2.5)` `Bancos Vetoriais & Embeddings` `NLP` `Web Scraping` `PyScript` |
+| **Governança & Processos** | `LGPD (Lei 13.709/2018)` • `DAMA-DMBOK / Data Quality` • `Análise de Conteúdo (Bardin)` • `PMBOK (PMI)` • `Scrum & Kanban` |
+| **Desenvolvimento & Ferramental** | ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white) `uv` ![Poetry](https://img.shields.io/badge/-Poetry-60A5FA?style=flat-square&logo=poetry&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![LaTeX](https://img.shields.io/badge/-LaTeX-008080?style=flat-square&logo=latex&logoColor=white) |
 
 </div>
 
@@ -119,7 +124,7 @@ Ao longo da minha trajetória na UFPR — organização com **mais de 40 mil usu
 
 ## 📫 Vamos Conversar?
 
-- **LinkedIn:** [linkedin.com/in/bruno-marafiga](https://linkedin.com/in/bruno-marafiga)
+- **LinkedIn:** [linkedin.com/in/bruno-marafiga](https://www.linkedin.com/in/bruno-marafiga)
 - **E-mail:** [brunomarafiga@proton.me](mailto:brunomarafiga@proton.me)
 - **Portfólio Web:** [brunomarafiga.github.io/portfolio](https://brunomarafiga.github.io/portfolio/)
 - **ORCID:** [0009-0002-0806-7771](https://orcid.org/0009-0002-0806-7771)
